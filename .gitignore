@@ -1,0 +1,14 @@
+dataset/
+dataset_dark/
+
+tf-gpu-env/
+yolo_venv/
+
+models/
+facenet_keras/
+
+*pt
+*pkl
+*.h5
+
+tesDeepface.py
